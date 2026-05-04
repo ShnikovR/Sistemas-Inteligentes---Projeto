@@ -1,0 +1,31 @@
+# https://taskfile.dev
+# Uso: task --list | task dev
+
+version: "3"
+
+vars:
+  PORT: "8080"
+
+tasks:
+  default:
+    desc: Mostra ajuda rápida
+    cmds:
+      - task --list
+
+  dev:
+    desc: Sobe servidor HTTP estático na pasta do projeto
+    dir: "{{.TASKFILE_DIR}}"
+    cmds:
+      - python -m http.server {{.PORT}}
+    interactive: true
+
+  dev-node:
+    desc: Alternativa com npx (precisa Node.js)
+    dir: "{{.TASKFILE_DIR}}"
+    cmds:
+      - npx --yes serve . -l {{.PORT}}
+
+  open:
+    desc: Abre o index no navegador padrão (Windows)
+    cmds:
+      - start http://localhost:{{.PORT}}/

@@ -1,0 +1,101 @@
+# 🎮 GameDev Pro – Página de Venda
+
+Landing page simples e moderna para venda de curso de criação de jogos.
+
+---
+
+## 🎯 Objetivo
+
+Converter visitantes em alunos, apresentando o curso de forma clara, rápida e atrativa.
+
+---
+
+## 🧰 Tecnologias
+
+- HTML
+- CSS (moderno / SaaS)
+- JavaScript (interações básicas)
+- Responsivo (mobile + desktop)
+
+---
+
+## 🎨 Estilo
+
+- Dark mode
+- Cores: roxo, azul, neon
+- Visual limpo e focado em conversão
+- Estilo: landing page de produto digital
+
+---
+
+## 🧩 Estrutura
+
+### 1. Hero (Topo)
+
+- Título forte:
+  **"Aprenda a Criar Jogos do Zero"**
+- Subtítulo curto
+- Botão CTA: **Comprar Agora**
+- Imagem/ilustração
+
+---
+
+### 2. Benefícios
+
+- Aprenda rápido
+- Sem experiência necessária
+- Crie seu primeiro jogo
+- Acesso vitalício
+
+---
+
+### 3. Conteúdo do Curso
+
+- Módulos:
+  - Introdução
+  - Lógica de jogos
+  - Uso de engine
+  - Criação de projeto
+
+---
+
+### 4. Prova Social
+
+- Depoimentos
+- Resultados de alunos
+
+---
+
+### 5. Oferta
+
+- Preço
+- Garantia (7 dias)
+- Botão CTA destacado
+
+---
+
+### 6. FAQ
+
+- Dúvidas comuns
+- Respostas diretas
+
+---
+
+## ⚙️ Componentes
+
+- Botões com hover
+- Scroll suave
+- Seções bem espaçadas
+- CTA repetido ao longo da página
+
+---
+
+## 🧠 UX
+
+- Leitura rápida
+- Foco em conversão
+- Pouco texto, alto impacto
+
+---
+
+## 📁 Estrutura

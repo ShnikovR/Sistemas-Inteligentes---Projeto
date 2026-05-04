@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="GameDev Pro — Aprenda a criar jogos do zero. Curso completo com acesso vitalício."
+    />
+    <title>GameDev Pro — Aprenda a Criar Jogos do Zero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="logo">GameDev<span class="logo-accent">Pro</span></a>
+        <nav class="nav" aria-label="Principal">
+          <a href="#beneficios" class="nav-link">Benefícios</a>
+          <a href="#curso" class="nav-link">Curso</a>
+          <a href="#depoimentos" class="nav-link">Alunos</a>
+          <a href="#checkout" class="nav-link nav-cta">Pagamento</a>
+        </nav>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#curso">Curso</a>
+        <a href="#depoimentos">Alunos</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#checkout">Pagamento</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="topo">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Curso completo · Do zero ao jogo</p>
+            <h1 class="hero-title">Aprenda a Criar Jogos do Zero</h1>
+            <p class="hero-sub">
+              Domine lógica, engine e um projeto real — sem enrolação. Ideal para quem quer entrar no mercado ou lançar o próprio jogo.
+            </p>
+            <div class="hero-actions">
+              <a href="#checkout" class="btn btn-primary btn-lg">Comprar Agora</a>
+              <a href="#curso" class="btn btn-ghost">Ver conteúdo</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-card">
+              <div class="hero-card-inner">
+                <span class="hero-pixel"></span>
+                <span class="hero-pixel p2"></span>
+                <span class="hero-pixel p3"></span>
+                <p class="hero-card-label">Seu primeiro jogo</p>
+                <div class="hero-bar"></div>
+                <div class="hero-bar short"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefícios -->
+      <section class="section benefits" id="beneficios">
+        <div class="container">
+          <h2 class="section-title">Por que GameDev Pro?</h2>
+          <p class="section-lead">Pouco texto, alto impacto — exatamente o que você precisa para começar.</p>
+          <ul class="benefit-grid">
+            <li class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">⚡</span>
+              <h3>Aprenda rápido</h3>
+              <p>Módulos diretos ao ponto. Você avança sem se perder em teoria infinita.</p>
+            </li>
+            <li class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">🎯</span>
+              <h3>Sem experiência necessária</h3>
+              <p>Começamos do absoluto zero. Se você usa computador, consegue acompanhar.</p>
+            </li>
+            <li class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">🎮</span>
+              <h3>Crie seu primeiro jogo</h3>
+              <p>Saia do curso com um projeto jogável para portfólio ou publicação.</p>
+            </li>
+            <li class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">∞</span>
+              <h3>Acesso vitalício</h3>
+              <p>Assista quando quiser, quantas vezes precisar. Atualizações inclusas.</p>
+            </li>
+          </ul>
+          <div class="section-cta">
+            <a href="#oferta" class="btn btn-primary">Quero começar</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conteúdo do curso -->
+      <section class="section course" id="curso">
+        <div class="container">
+          <h2 class="section-title">Conteúdo do curso</h2>
+          <p class="section-lead">Quatro módulos que levam você da ideia ao jogo.</p>
+          <ol class="module-list">
+            <li class="module-item">
+              <span class="module-num">01</span>
+              <div>
+                <h3>Introdução</h3>
+                <p>Panorama do mercado, ferramentas e como pensar como desenvolvedor de jogos.</p>
+              </div>
+            </li>
+            <li class="module-item">
+              <span class="module-num">02</span>
+              <div>
+                <h3>Lógica de jogos</h3>
+                <p>Estados, loops de jogo, física básica e o que torna uma mecânica divertida.</p>
+              </div>
+            </li>
+            <li class="module-item">
+              <span class="module-num">03</span>
+              <div>
+                <h3>Uso de engine</h3>
+                <p>Interface, cenas, assets e pipeline para construir levels com agilidade.</p>
+              </div>
+            </li>
+            <li class="module-item">
+              <span class="module-num">04</span>
+              <div>
+                <h3>Criação de projeto</h3>
+                <p>Do protótipo ao polimento: UI, som, build e publicação do seu título.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="section-cta">
+            <a href="#oferta" class="btn btn-primary">Garantir minha vaga</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prova social -->
+      <section class="section social" id="depoimentos">
+        <div class="container">
+          <h2 class="section-title">O que os alunos dizem</h2>
+          <p class="section-lead">Resultados reais de quem aplicou o método.</p>
+          <div class="testimonial-grid">
+            <blockquote class="testimonial">
+              <p>
+                “Em 6 semanas tinha um protótipo jogável. A didática é objetiva — perfeito para quem trabalha o dia todo.”
+              </p>
+              <footer>— Marina L., designer</footer>
+            </blockquote>
+            <blockquote class="testimonial">
+              <p>
+                “Nunca tinha programado. Hoje estou no segundo jogo e já fechei freelas na área.”
+              </p>
+              <footer>— Rafael T., ex-suporte</footer>
+            </blockquote>
+            <blockquote class="testimonial">
+              <p>
+                “O módulo de engine economizou meses de tentativa e erro. Recomendo demais.”
+              </p>
+              <footer>— Camila S., artista 3D</footer>
+            </blockquote>
+          </div>
+          <ul class="results-strip">
+            <li><strong>2.500+</strong> alunos</li>
+            <li><strong>4.9</strong> avaliação média</li>
+            <li><strong>120+</strong> jogos publicados pelos alunos</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Oferta -->
+      <section class="section offer" id="oferta">
+        <div class="container">
+          <div class="offer-card">
+            <div class="offer-content">
+              <h2 class="offer-title">Oferta especial</h2>
+              <p class="offer-tagline">Tudo o que você precisa para criar seu primeiro jogo profissional.</p>
+              <ul class="offer-list">
+                <li>Todos os módulos em vídeo HD</li>
+                <li>Materiais e projetos base</li>
+                <li>Suporte à comunidade</li>
+                <li>Atualizações vitalícias</li>
+              </ul>
+              <div class="price-block">
+                <span class="price-old">De R$ 497</span>
+                <span class="price-current">
+                  <span class="price-currency">R$</span> 297
+                </span>
+                <span class="price-note">pagamento único</span>
+              </div>
+              <p class="guarantee">Garantia incondicional de <strong>7 dias</strong>. Se não for para você, devolvemos 100%.</p>
+              <a href="#checkout" class="btn btn-primary btn-lg btn-block cta-purchase">Comprar Agora</a>
+              <p class="offer-micro">Pagamento seguro · Acesso imediato após a confirmação</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Checkout / forma de pagamento -->
+      <section class="section checkout" id="checkout" aria-labelledby="checkout-title">
+        <div class="container">
+          <h2 class="section-title" id="checkout-title">Finalize sua compra</h2>
+          <p class="section-lead checkout-lead">
+            Escolha como prefere pagar. Ambiente seguro — seus dados são protegidos com criptografia.
+          </p>
+          <div class="checkout-grid">
+            <aside class="checkout-summary" aria-labelledby="summary-title">
+              <h3 id="summary-title" class="checkout-summary-title">Resumo do pedido</h3>
+              <div class="checkout-summary-row">
+                <span>GameDev Pro — acesso vitalício</span>
+                <span class="checkout-price">R$&nbsp;297,00</span>
+              </div>
+              <p class="checkout-summary-note">
+                Inclui todos os módulos, materiais, comunidade e atualizações futuras do programa.
+              </p>
+              <a href="#oferta" class="checkout-back">← Voltar à oferta</a>
+            </aside>
+            <form class="checkout-form" id="checkout-form" novalidate>
+              <fieldset class="payment-fieldset">
+                <legend class="payment-legend">Forma de pagamento</legend>
+                <div class="payment-options" role="radiogroup" aria-label="Selecione a forma de pagamento">
+                  <label class="payment-option">
+                    <input type="radio" name="payment" value="pix" checked />
+                    <span class="payment-option-card">
+                      <span class="payment-option-icon" aria-hidden="true">📱</span>
+                      <span class="payment-option-text">
+                        <span class="payment-option-name">PIX</span>
+                        <span class="payment-option-desc">Aprovação em minutos · à vista</span>
+                      </span>
+                      <span class="payment-option-badge">Rápido</span>
+                    </span>
+                  </label>
+                  <label class="payment-option">
+                    <input type="radio" name="payment" value="card" />
+                    <span class="payment-option-card">
+                      <span class="payment-option-icon" aria-hidden="true">💳</span>
+                      <span class="payment-option-text">
+                        <span class="payment-option-name">Cartão de crédito</span>
+                        <span class="payment-option-desc">Visa, Mastercard, Elo, Amex · parcelamento</span>
+                      </span>
+                    </span>
+                  </label>
+                  <label class="payment-option">
+                    <input type="radio" name="payment" value="boleto" />
+                    <span class="payment-option-card">
+                      <span class="payment-option-icon" aria-hidden="true">📄</span>
+                      <span class="payment-option-text">
+                        <span class="payment-option-name">Boleto bancário</span>
+                        <span class="payment-option-desc">Compensação em até 3 dias úteis</span>
+                      </span>
+                    </span>
+                  </label>
+                  <label class="payment-option">
+                    <input type="radio" name="payment" value="paypal" />
+                    <span class="payment-option-card">
+                      <span class="payment-option-icon payment-option-icon-text" aria-hidden="true">PP</span>
+                      <span class="payment-option-text">
+                        <span class="payment-option-name">PayPal</span>
+                        <span class="payment-option-desc">Saldo ou cartão vinculado à conta</span>
+                      </span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+              <div class="checkout-hint" id="checkout-hint" role="status" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="checkout-submit">
+                Continuar para pagamento
+              </button>
+              <p class="checkout-legal">
+                Ao continuar, você concorda com os termos de uso e política de privacidade do produto.
+                Pagamento processado por gateway parceiro certificado (PCI).
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section faq" id="faq">
+        <div class="container">
+          <h2 class="section-title">Perguntas frequentes</h2>
+          <p class="section-lead faq-intro">
+            As respostas abaixo cobrem as dúvidas que mais recebemos antes da compra e durante o curso.
+          </p>
+          <div class="faq-list" role="list">
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                Preciso saber programar antes de comprar?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  <strong>Não.</strong> O GameDev Pro foi feito para quem está começando do zero. Você vai aprender noções de
+                  programação aos poucos, sempre ligadas a exercícios de jogo — não é aquele curso seco de sintaxe.
+                  Se você já tiver alguma base, vai acelerar nos primeiros módulos; se não tiver, o ritmo e os exemplos
+                  guiados evitam que você fique perdido.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                Quanto tempo leva para eu terminar o curso?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  Depende do seu ritmo. Na média, quem dedica <strong>6 a 10 horas por semana</strong> conclui entre
+                  <strong>4 e 8 semanas</strong>. Como o acesso é vitalício, não há prazo máximo: você pode pausar e
+                  retomar quando quiser, inclusive rever as aulas antes de publicar seu jogo.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                Meu computador roda? Quais são os requisitos?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  O curso é gravado em <strong>Windows</strong> e <strong>macOS</strong>; os passos da engine são os mesmos
+                  em ambos, com pequenas diferenças de atalhos quando necessário. Em geral, um PC ou Mac com
+                  <strong>8&nbsp;GB de RAM</strong> (16&nbsp;GB recomendados para projetos maiores), espaço em disco para a
+                  engine e assets, e placa de vídeo compatível com a engine já é suficiente para acompanhar todas as aulas.
+                  Os requisitos exatos da versão da engine usada no curso aparecem na primeira aula e na área do aluno.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                Posso parcelar? O boleto atrasa o acesso?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  No <strong>cartão de crédito</strong>, normalmente oferecemos parcelamento em até
+                  <strong>12x</strong> (sujeito à análise do emissor e do gateway). No <strong>PIX</strong>, o pagamento é
+                  à vista e a liberação costuma ser em poucos minutos após a confirmação.
+                </p>
+                <p>
+                  No <strong>boleto</strong>, o acesso é liberado após a <strong>compensação bancária</strong>, em até
+                  cerca de <strong>3 dias úteis</strong>. Se precisar começar com urgência, prefira PIX ou cartão.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                Onde assisto as aulas? Funciona no celular?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  As aulas ficam em uma <strong>área logada do aluno</strong> (navegador). Você pode assistir no celular ou
+                  tablet para teoria e revisão; para seguir os módulos práticos da engine, recomendamos
+                  <strong>computador</strong>, que é onde você vai instalar as ferramentas e montar o projeto.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                Qual engine e linguagem o curso usa?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  O foco é desenvolvimento de jogos com uma <strong>engine moderna amplamente usada na indústria</strong>
+                  (interface, cenas, física, build). A linguagem de script ensinada no curso é a que essa engine utiliza
+                  oficialmente, com projetos reais do zero até um jogo jogável. O nome exato da stack e o passo a passo de
+                  instalação estão na área do aluno logo após a compra.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                Tem certificado? Vale para currículo?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  Sim. Ao concluir os requisitos do programa (módulos e entregas indicadas no cronograma), você pode emitir um
+                  <strong>certificado de conclusão</strong> na plataforma. Ele comprova que você passou pelo treinamento;
+                  para vagas na área, o que mais conta junto ao certificado é o <strong>portfólio com o jogo que você
+                  publicar</strong> — e é exatamente isso que o curso te guia a construir.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                Como funciona o suporte e a comunidade?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  Você entra na <strong>comunidade de alunos</strong> para tirar dúvidas, ver projetos de colegas e
+                  participar de debates. O suporte cobre dúvidas sobre o conteúdo e a plataforma nos canais oficiais;
+                  não inclui debug remoto ilimitado de jogos pessoais fora do escopo do curso, mas há orientação para você
+                  saber onde buscar ajuda (documentação, fóruns, boas práticas).
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                As atualizações do curso são gratuitas?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  <strong>Sim.</strong> Enquanto o produto GameDev Pro existir, você continua tendo acesso às
+                  <strong>atualizações da mesma trilha</strong> que comprou — novas aulas complementares, ajustes quando a
+                  engine muda de versão, e melhorias de materiais. Produtos ou mentorias avançadas separadas, se existirem,
+                  podem ser vendidos à parte.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                Posso usar minha conta em mais de um dispositivo?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  O acesso é <strong>pessoal e intransferível</strong>. Você pode assistir em mais de um aparelho seu (por
+                  exemplo, PC e celular), mas o compartilhamento de login com terceiros viola os termos e pode resultar em
+                  bloqueio. Em caso de troca de equipamento, basta acessar com seu e-mail e senha na nova máquina.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button type="button" class="faq-question" aria-expanded="false">
+                E se eu me arrepender da compra?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  Você tem <strong>7 dias corridos</strong> a partir da confirmação do pagamento para solicitar
+                  <strong>reembolso integral</strong>, conforme o Código de Defesa do Consumidor para compras à distância.
+                  Basta entrar em contato pelo canal oficial de suporte informando o e-mail da compra. Devolvemos pelo mesmo
+                  meio em que pagou, nos prazos do seu banco ou operadora.
+                </p>
+                <p>
+                  O objetivo é você testar o curso sem risco: se não for o que esperava, não ficamos com o seu dinheiro.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="section-cta faq-cta">
+            <a href="#checkout" class="btn btn-primary">Ir para pagamento</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">© <span id="year"></span> GameDev Pro. Todos os direitos reservados.</p>
+        <a href="#topo" class="footer-top">Voltar ao topo</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
